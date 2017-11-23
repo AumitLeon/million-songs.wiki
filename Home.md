@@ -1,5 +1,7 @@
 ## **Welcome to the million-songs wiki!**
 
+A machine learning approach to the million song dataset by Aumit Leon and Mariana Echeverria
+
 The data directory has subdirectories that act like volumes-- if you go deep enough you'll find the H5 files that correspond to each song.
 
 
@@ -23,3 +25,6 @@ As far as I can tell, each h5 file corresponds to one song. That might not be tr
 * Finish extracting the data, pick out what features we want to use
 * Pick what aspect of the data we want to run experiment on
 * Prototype some crude ML models!
+
+### Data preprocessing and other information
+The dataset uses the Echo Nest API to collect quantitative information about songs (danceability, tempo, loudness, segment analysis, etc). The Echo Nest was acquired by Spotify and integreated into Spotify API's, and is still available for use by developers. To learn more, visit: https://developer.spotify.com/spotify-echo-nest-api/
