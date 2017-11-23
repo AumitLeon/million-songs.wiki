@@ -1,8 +1,12 @@
-Welcome to the million-songs wiki!
+## **Welcome to the million-songs wiki!**
 
 The data directory has subdirectories that act like volumes-- if you go deep enough you'll find the H5 files that correspond to each song.
 
-Converting the data to a usable format
+
+***
+
+
+### Converting the data to a usable format
 
 The data is given to us in HD5 format (https://support.hdfgroup.org/HDF5/whatishdf5.html).
 
