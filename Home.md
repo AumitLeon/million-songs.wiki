@@ -6,7 +6,8 @@ The data directory has subdirectories that act like volumes-- if you go deep eno
 
 
 ***
-
+### The Dataset
+The Million Songs Dataset has data on 1,000,000 songs for 44,745 unique artists, along with user supplied tags from the MusicBrainz website.
 
 ### Converting the data to a usable format
 
