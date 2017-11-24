@@ -8,4 +8,5 @@ When the dataset was originally released several years ago, this paper was relea
 http://ismir2011.ismir.net/papers/OS6-1.pdf
 
 ### Music Genre Classification with the Million Song Dataset
+This paper catalogs an interesting approach to Genre-classification, and provides insight into the different features that might be useful for genre classification. In particular, they have concluded that timbre features work, bag-of-words lyric features work, and lyric data gives different information from audio data. Furthermore, they've also concluded that combining audio and lyric features proves to be an effective mechanism for genre classification. along with tempo and loudness. 
 http://www.ee.columbia.edu/~dliang/files/FINAL.pdf
