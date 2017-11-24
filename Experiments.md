@@ -5,6 +5,8 @@ _**11/24/2017**_
 
 We added a new subdirectory called `experiment-notebooks/` which can serve as a more detailed documentation of the experiments that we will be running. In addition to the code that we directly push, these notebooks will come with explanations on how we got a particular result. The hope is that this effort will make our work more transparent, easy to follow, and reproducible. 
 
+Also ran an **SVM** experiment that matches the neural net experiment. It uses the same data, same training/test split, and actually produces the same accuracy... which is interesting. We can look more into this, I've just been throwing some models at the data and seeing what happens. 7.5% accuracy gives us a lot of room to move up.
+
 
 _**11/23/2017**_
 
