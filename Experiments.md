@@ -1,6 +1,10 @@
 This serves as a log for our experiments-- we can easily keep track of the what we're working on to easily track what methods are worth pursuing further.
 
 ***
+_**11/24/2017**_
+We added a new subdirectory called `experiment-notebooks/` which can serve as a more detailed documentation of the experiments that we will be running. In addition to the code that we directly push, these notebooks will come with explanations on how we got a particular result. The hope is that this effort will make our work more transparent, easy to follow, and reproducible. 
+
+
 _**11/23/2017**_
 
 Currently working on a crude neural net that can classify what year a song was released. This implementation is run on the simplified dataset focused on year classification (see the home page to download and use this dataset). Only getting 7.5% accuracy so far, with 10000 training examples and 1000 test examples. Network archiecture has 4 hidden layers, each with 100 nodes. Alpha = 0.001.
