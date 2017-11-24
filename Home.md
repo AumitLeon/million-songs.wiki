@@ -19,7 +19,10 @@ The million song dataset provides python wrappers within hd5_getters.py that can
 
 get_data.py will visit every subdirectory (starting from the path you give indir), and will create a CSV of the data extracted from each h5 file. You don't need to put this script any place special, just be sure to provide it a proper path for indir. The output.csv file will be created in the same directory as this python script, so be sure not to commit that CSV file to Git :)
 
-As far as I can tell, each h5 file corresponds to one song. That might not be true of every h5 file, maybe there is a way we can verify this?
+### Year Prediction Dataset
+The year prediction dataset is a simplified subset of the Million Song Dataset. This dataset has 90 attributes (features): 12 = timbre average, 78 = timbre covariance. The dataset is available at: http://archive.ics.uci.edu/ml/datasets/YearPredictionMSD
+
+When you download the dataset, you get a large, comma separated text file-- because the data is already comma separated, to get this data into a CSV you can open with excel, `cd` into the diectory where you have the dataset downloaded, and run the following: `cat YearPredictionsMSD.txt > yp.csv`
 
 ### Things to work on
 
