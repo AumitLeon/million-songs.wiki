@@ -1,6 +1,10 @@
 This serves as a log for our experiments-- we can easily keep track of the what we're working on to easily track what methods are worth pursuing further.
 
 ***
+_**11/25/2017**_
+
+Ran a few more experiments testing the network architecture. I attempted to overfit (training and testing on the same data, setting alpha (regularization parameter) to 0). I noticed that when trained and tested on a small amount of data (say, 10 examples), the model is able to overfit. Increasing the amount of data you train and test on decreases accuracy-- to counteract this, we add hidden nodes and layers to gain back some of that accuracy. More data tells us that we need more layers/hidden nodes. How can we tune this in an efficient manner, and why is this the behavior of the model thus far?
+
 _**11/24/2017**_
 
 We added a new subdirectory called `experiment-notebooks/` which can serve as a more detailed documentation of the experiments that we will be running. In addition to the code that we directly push, these notebooks will come with explanations on how we got a particular result. The hope is that this effort will make our work more transparent, easy to follow, and reproducible. 
