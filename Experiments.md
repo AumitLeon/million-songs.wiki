@@ -1,6 +1,11 @@
 This serves as a log for our experiments-- we can easily keep track of the what we're working on to easily track what methods are worth pursuing further.
 
 ***
+_**11/27/2017**_
+
+We've begun running experiments in parallel-- in addition to building a neural net and SVM to tackle year prediction, we are also working of lyrics that apply to a subset of the songs in the Million Song Dataset to create a clustering algorithm that can infer things like tempo, loudness, and other features from lyrics. We hope to extrapolate mood from these clusterings by analyzing the features of songs that end up in the same cluster.
+
+
 _**11/25/2017**_
 
 Ran a few more experiments testing the network architecture. I attempted to overfit (training and testing on the same data, setting alpha (regularization parameter) to 0). I noticed that when trained and tested on a small amount of data (say, 10 examples), the model is able to overfit. Increasing the amount of data you train and test on decreases accuracy-- to counteract this, we add hidden nodes and layers to gain back some of that accuracy. More data tells us that we need more layers/hidden nodes. How can we tune this in an efficient manner, and why is this the behavior of the model thus far?
