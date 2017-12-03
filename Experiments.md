@@ -5,7 +5,9 @@ _**12/2/2017**_
 
 In order to develop a more iterative pipeline for our work, we've started submitting jobs to the Condor computing system available within Middlebury's CS lab. We've begun testing various models for our data-- confronting the lyrics data as well as the year prediction data. We are continuing to iterate the neural net model that we've developed for year prediction-- in particular, we are exploring libraries (such as keras) that will allows us to iterate over our experiments more quickly and efficiently. We are also looking to iterate over our k-means clustering model more efficiently as a means of developing a solid understanding of how various aspects of our data are related. For these experiments, we have been testing code that we've written alongside existing libraries such as within Scikit-learn.
 
-We currently have 3 jobs running on the Condor system, all of which are focused on year prediction. In particular, we are testing a large neural network architecture (
+We currently have 2 jobs running on the Condor system, both of which are focused on year prediction. In particular, we are testing a large neural network architecture (20 layers with 1000 activation units, with a few smaller units) with 100,000 training examples, as well a grid search for a neural net with 50,000 training examples. 
+
+From running several experiments with the keras framework, we've been able to conclude with a high degree of accuracy that we have a high variance problem-- our model does not generalize well. Future experiments will build off of this understanding.
 
 _**11/27/2017**_
 
