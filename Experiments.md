@@ -22,6 +22,8 @@ Running multiple experiments on condor:
 
 * batch_size: 32
 
+**Performance:**
+Still Running.
  
 
 
