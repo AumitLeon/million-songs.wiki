@@ -3,7 +3,56 @@ This serves as a log for our experiments-- we can easily keep track of the what 
 ***
 _**12/3/2017**_
 
+
 Running multiple experiments on condor: 
+
+### more_data_no_scaling: 
+
+* Hidden Layers: 5
+
+* Hidden units: 100 for each of the 5 hidden units
+
+* Activation Function = Relu For hidden layers, softmax for output layer 
+
+* Regularization  = 0.00001 (Same for all hidden layers)
+
+* Training: 100000 examples
+
+* Validation split: 0.1
+
+* Epochs: 200
+
+* batch_size: 32
+
+* Feature scaling: No
+
+**Performance:**
+Still Running.
+
+
+### deeper_net:
+
+* Hidden Layers: 200
+
+* Hidden units: 10 for each of the 100 hidden units
+
+* Activation Function = Relu For hidden layers, softmax for output layer 
+
+* Regularization  = 0.0001 (Same for all hidden layers)
+
+* Training: 100000 examples
+
+* Validation split: 0.1
+
+* Epochs: 100
+
+* batch_size: 15
+
+* feature scaling: Yes
+
+**Performance:**
+Still Running.
+
 ### deep_net:
 
 * Hidden Layers: 100
@@ -21,6 +70,8 @@ Running multiple experiments on condor:
 * Epochs: 200
 
 * batch_size: 32
+
+* feature scaling: Yes
 
 **Performance:**
 Still Running.
@@ -46,9 +97,6 @@ Still Running.
 
 **Performance:**
 Still Running.
- 
-
-
 
 _**12/2/2017**_
 
