@@ -175,32 +175,6 @@ Running multiple experiments on condor:
 ![](https://github.com/AumitLeon/million-songs/blob/master/plots/deeper_net_model_acc.png)
 ![](https://github.com/AumitLeon/million-songs/blob/master/plots/deeper_net_model_loss.png)
 
-### deep_net:
-
-* Hidden Layers: 100
-
-* Hidden units: 10 for each of the 100 hidden units
-
-* Activation Function = Relu For hidden layers, softmax for output layer 
-
-* Regularization  = 0.00001 (Same for all hidden layers)
-
-* Training: 100000 examples
-
-* Validation split: 0.1
-
-* Epochs: 200
-
-* batch_size: 32
-
-* Feature scaling: Yes
-
-* Optimizer: SGD
-
-**Performance:**
-Still Running.
-
-
 ### more_data_1: 
 
 * Hidden Layers: 5
