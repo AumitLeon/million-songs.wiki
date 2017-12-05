@@ -16,7 +16,7 @@ Running multiple experiments on condor:
 
 * Regularization  = 0.00001 (Same for all hidden layers)
 
-* Training: 100000 examples
+* Training: 30000 examples
 
 * Validation split: 0.1
 
@@ -51,7 +51,7 @@ Still Running.
 * feature scaling: Yes
 
 **Performance:**
-Still Running.
+Killed by signal 9.
 
 ### deep_net:
 
