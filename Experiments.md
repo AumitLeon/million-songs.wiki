@@ -3,6 +3,36 @@ This serves as a log for our experiments-- we can easily keep track of the what 
 ***
 _**12/3/2017**_
 
+### deep_tuned:
+* Hidden Layers: 50
+
+* Hidden units: 100 for each of the 5 hidden units
+
+* Activation Function = Relu For hidden layers, softmax for output layer 
+
+* Regularization  = 0.00001 (Same for all hidden layers)
+
+* Training: 150000 examples
+
+* Validation split: 0.1
+
+* Epochs: 400
+
+* batch_size: 15
+
+* feature scaling: Yes
+
+* Optimizer: SGD
+
+* Learning rate: 0.01
+
+* Decay rate: 1e-6
+
+* Neterov: True
+
+**Performance:**
+Still running.
+
 ### extra_deep_net:
 * Hidden Layers: 250
 
