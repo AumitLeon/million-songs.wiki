@@ -175,29 +175,6 @@ Running multiple experiments on condor:
 ![](https://github.com/AumitLeon/million-songs/blob/master/plots/deeper_net_model_acc.png)
 ![](https://github.com/AumitLeon/million-songs/blob/master/plots/deeper_net_model_loss.png)
 
-### more_data_1: 
-
-* Hidden Layers: 5
-
-* Hidden units: 100 for each of the 5 hidden units
-
-* Activation Function = Relu For hidden layers, softmax for output layer 
-
-* Regularization  = 0.00001 (Same for all hidden layers)
-
-* Training: 100000 examples
-
-* Validation split: 0.1
-
-* Epochs: 200
-
-* batch_size: 32
-
-* Optimizer: SGD
-
-**Performance:**
-Still Running.
-
 _**12/2/2017**_
 
 In order to develop a more iterative pipeline for our work, we've started submitting jobs to the Condor computing system available within Middlebury's CS lab. We've begun testing various models for our data-- confronting the lyrics data as well as the year prediction data. We are continuing to iterate the neural net model that we've developed for year prediction-- in particular, we are exploring libraries (such as keras) that will allows us to iterate over our experiments more quickly and efficiently. We are also looking to iterate over our k-means clustering model more efficiently as a means of developing a solid understanding of how various aspects of our data are related. For these experiments, we have been testing code that we've written alongside existing libraries such as within Scikit-learn.
