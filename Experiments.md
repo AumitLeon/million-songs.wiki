@@ -33,7 +33,7 @@ Running multiple experiments on condor:
 
 ### deep_net:
 
-* Hidden Layers: 5
+* Hidden Layers: 10
 
 * Hidden units: 100 for each of the 5 hidden units
 
