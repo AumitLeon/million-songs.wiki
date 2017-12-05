@@ -27,7 +27,9 @@ Running multiple experiments on condor:
 * Feature scaling: No
 
 **Performance:**
-Still Running.
+6.3% validation performance
+![](https://github.com/AumitLeon/million-songs/blob/master/plots/more_data_no_scaling_model_acc.png)
+![](https://github.com/AumitLeon/million-songs/blob/master/plots/more_data_no_scaling_model_loss.png)
 
 
 ### deeper_net:
