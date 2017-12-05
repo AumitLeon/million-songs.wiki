@@ -28,6 +28,9 @@ Running multiple experiments on condor:
 
 * Optimizer: SGD
 
+![](https://github.com/AumitLeon/million-songs/blob/master/plots/simple_model_acc.png)
+![](https://github.com/AumitLeon/million-songs/blob/master/plots/simple_model_loss.png)
+
 ### deep_net:
 
 * Hidden Layers: 5
