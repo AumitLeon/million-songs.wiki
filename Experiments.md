@@ -6,6 +6,34 @@ _**12/3/2017**_
 
 Running multiple experiments on condor: 
 
+### simple_model:
+
+### deep_net:
+
+* Hidden Layers: 5
+
+* Hidden units: 100 for each of the 5 hidden units
+
+* Activation Function = Relu For hidden layers, softmax for output layer 
+
+* Regularization  = 0.00001 (Same for all hidden layers)
+
+* Training: 10000 examples
+
+* Validation split: 0.1
+
+* Epochs: 200
+
+* batch_size: 32
+
+* feature scaling: Yes
+
+* Optimizer: SGD
+
+**Performance:**
+Still Running.
+
+
 ### more_data_no_scaling: 
 
 * Hidden Layers: 5
@@ -25,6 +53,8 @@ Running multiple experiments on condor:
 * batch_size: 32
 
 * Feature scaling: No
+
+* Optimizer: SGD
 
 **Performance:**
 6.3% validation performance
@@ -50,7 +80,9 @@ Running multiple experiments on condor:
 
 * batch_size: 15
 
-* feature scaling: Yes
+* Feature scaling: Yes
+
+* Optimizer: SGD
 
 **Performance:**
 Killed by signal 9.
@@ -73,7 +105,9 @@ Killed by signal 9.
 
 * batch_size: 32
 
-* feature scaling: Yes
+* Feature scaling: Yes
+
+* Optimizer: SGD
 
 **Performance:**
 Still Running.
