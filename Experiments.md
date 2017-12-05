@@ -152,8 +152,8 @@ Running multiple experiments on condor:
 **Performance:**
 9.2% accuracy on validation set.
 
-![](https://github.com/AumitLeon/million-songs/blob/master/plots/deep_net_model_acc.png)
-![](https://github.com/AumitLeon/million-songs/blob/master/plots/deep_net_model_loss.png)
+![](https://github.com/AumitLeon/million-songs/blob/master/plots/deep_original_model_acc.png)
+![](https://github.com/AumitLeon/million-songs/blob/master/plots/deep_original_model_loss.png)
 
 ### more_data_no_scaling: 
 
