@@ -5,7 +5,7 @@ _**12/3/2017**_
 
 ### deep_net second interation:
 
-* Hidden Layers: 15
+* Hidden Layers: 25
 
 * Hidden units: 100 for each of the 5 hidden units
 
