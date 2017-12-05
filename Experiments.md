@@ -54,8 +54,10 @@ Running multiple experiments on condor:
 * Optimizer: SGD
 
 **Performance:**
-Still Running.
+9.2% accuracy on validation set.
 
+![](https://github.com/AumitLeon/million-songs/blob/master/plots/deep_net_model_acc.png)
+![](https://github.com/AumitLeon/million-songs/blob/master/plots/deep_net_model_loss.png)
 
 ### more_data_no_scaling: 
 
