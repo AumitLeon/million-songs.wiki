@@ -31,13 +31,16 @@ _**12/3/2017**_
 * Neterov: True
 
 **Performance:**
-Still running.
+6.5% performance on test set.
+
+![](https://github.com/AumitLeon/million-songs/blob/master/plots/extra_deep_net_model_acc.png)
+![](https://github.com/AumitLeon/million-songs/blob/master/plots/extra_deep_net_model_loss.png)
 
 ### deep_net second interation:
 
 * Hidden Layers: 25
 
-* Hidden units: 100 for each of the 5 hidden units
+* Hidden units: 100 for each of the 25 hidden units
 
 * Activation Function = Relu For hidden layers, softmax for output layer 
 
@@ -62,7 +65,10 @@ Still running.
 * Neterov: True
 
 **Performance:**
-Still running.
+8.1% on the test set. 
+
+![](https://github.com/AumitLeon/million-songs/blob/master/plots/deep_net_model_acc.png)
+![](https://github.com/AumitLeon/million-songs/blob/master/plots/deep_net_model_loss.png)
 
 Running multiple experiments on condor: 
 
