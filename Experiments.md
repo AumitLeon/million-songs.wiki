@@ -16,7 +16,7 @@ _**12/3/2017**_
 
 * Validation split: 0.1
 
-* Epochs: 200
+* Epochs: 400
 
 * batch_size: 32
 
