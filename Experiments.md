@@ -170,7 +170,10 @@ Running multiple experiments on condor:
 * Optimizer: SGD
 
 **Performance:**
-Killed by signal 9.
+6.5% accuracy on the validation set. 
+
+![](https://github.com/AumitLeon/million-songs/blob/master/plots/deeper_net_model_acc.png)
+![](https://github.com/AumitLeon/million-songs/blob/master/plots/deeper_net_model_loss.png)
 
 ### deep_net:
 
