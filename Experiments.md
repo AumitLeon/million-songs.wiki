@@ -31,7 +31,10 @@ _**12/3/2017**_
 * Neterov: True
 
 **Performance:**
-Still running.
+7.8% accuracy on the validation set.
+
+![](https://github.com/AumitLeon/million-songs/blob/master/plots/deep_tuned_model_acc.png)
+![](https://github.com/AumitLeon/million-songs/blob/master/plots/deep_tuned_model_loss.png)
 
 ### extra_deep_net:
 * Hidden Layers: 250
