@@ -1,7 +1,7 @@
 ## Using scikit-learn KMeans 
 
 ### Experiments and Results
-1. K = 1 to 30
+1. K = 1 to 30. Using a set of 10,000 songs
 
 List of Costs 
 * K = 1. J = 65.71692241
