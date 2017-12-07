@@ -3,6 +3,10 @@
 ### Experiments and Results
 1. K = 1 to 30. Using a set of 10,000 songs
 
+![](https://github.com/AumitLeon/million-songs/blob/master/plots/KMeansK1_30.png)
+
+
+
 List of Costs 
 * K = 1. J = 65.71692241
 * K = 2. J = 62.5335295123
