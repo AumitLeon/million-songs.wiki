@@ -100,6 +100,12 @@ Cluster 9: 1
 
 As shown above, most of the tracks were assigned to just 3 clusters out of the 10. This would be a interesting fact to investigate for future work.
 
+### Using HW5 KMeans program
+
+**1. K = 1 to 30. Using all 1,000 trackss**
+
+![](https://github.com/AumitLeon/million-songs/blob/master/plots/1000ex.png)
+
 ### Choosing value of K
 
 By applying the “elbow method” to the above graph for J vs. K=1-30, we can see how from K=1 the cost J goes down rapidly, and after it reaches K=3, the cost starts going down slowly.
