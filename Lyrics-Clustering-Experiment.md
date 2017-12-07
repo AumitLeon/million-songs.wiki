@@ -78,6 +78,7 @@ _List of Costs_
 **2. K = 10**
 
 _J = 60.4381434773_
+
 Cluster 0: 1
 
 Cluster 1: 155786
@@ -102,7 +103,7 @@ As shown above, most of the tracks were assigned to just 3 clusters out of the 1
 
 ### Using HW5 KMeans program
 
-**1. K = 1 to 30. Using all 1,000 trackss**
+**1. K = 1 to 30. Using 1,000 trackss**
 
 ![](https://github.com/AumitLeon/million-songs/blob/master/plots/1000ex.png)
 
