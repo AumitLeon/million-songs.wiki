@@ -135,7 +135,9 @@ This model achieved 8.1% on the test set, which is a bit higher than the accurac
 ![](https://github.com/AumitLeon/million-songs/blob/master/plots/simple_model_acc.png)
 ![](https://github.com/AumitLeon/million-songs/blob/master/plots/simple_model_loss.png)
 
-### deep_net:
+This model achieved 7% accuracy on the test set. This was one of the simpler models that we developed and tested, but is still interesting to observe. In particular, the model accuracy told us that we had an overfitting problem-- if we wanted to address this, it might requires that we focus on developing a model that is definitely overfitting-- in order to improve performance, it might make sense to add more data, regularization, and tune the neural network architecture. The model loss plot highlights a similar trend, the loss of the test set steadily increases, while the loss of the training set decreases. The large gap between these accuracies can be closed by adding more data-- a trend observed in the experiments above. 
+
+### Mini Deep Net: 10 Hidden Layers
 
 * Hidden Layers: 10
 
@@ -163,7 +165,9 @@ This model achieved 8.1% on the test set, which is a bit higher than the accurac
 ![](https://github.com/AumitLeon/million-songs/blob/master/plots/deep_original_model_acc.png)
 ![](https://github.com/AumitLeon/million-songs/blob/master/plots/deep_original_model_loss.png)
 
-### more_data_no_scaling: 
+This model has produced the highest test set accuracy thus far: 9.2%. Observing the model accuracy plot shows that the training and test accuracies follow the same general trend, but the test set accuracy oscillates more wildly-- possibly a function of our learning rate. The model loss plot is indicative of the other networks with more layers that we've developed thus far: the training and test set accuracies decrease together.  
+
+### Simple Net: 5 Hidden Layers, 30,000 examples, No scaling 
 
 * Hidden Layers: 5
 
@@ -186,12 +190,13 @@ This model achieved 8.1% on the test set, which is a bit higher than the accurac
 * Optimizer: SGD
 
 **Performance:**
-6.3% validation performance
+
 ![](https://github.com/AumitLeon/million-songs/blob/master/plots/more_data_no_scaling_model_acc.png)
 ![](https://github.com/AumitLeon/million-songs/blob/master/plots/more_data_no_scaling_model_loss.png)
 
+This experiment was meant to measure the effect of feature scaling on our models. It achieved a 6.2% test set accuracy, which is a bit lower than the accuracies we have been observing to this point. The model accuracy plot is similar to the plot we observed for our simple model: the training set accuracy goes up steadily, but the test set accuracy remains relatively stagnant. The model loss plot shows that the gap between the test and train loss has decreased-- this can be a function of training on more data. 
 
-### deeper_net:
+### Deep Net: 200 Hidden Layers
 
 * Hidden Layers: 200
 
@@ -214,10 +219,13 @@ This model achieved 8.1% on the test set, which is a bit higher than the accurac
 * Optimizer: SGD
 
 **Performance:**
-6.5% accuracy on the validation set. 
 
 ![](https://github.com/AumitLeon/million-songs/blob/master/plots/deeper_net_model_acc.png)
 ![](https://github.com/AumitLeon/million-songs/blob/master/plots/deeper_net_model_loss.png)
+
+This model achived a 6.5% accuracy on the test set-- which is on the lower end of our other observations. The model accuracy plot shows the test set oscillating wildly, while the train accuracy remains relatively stagnant. The model loss plot shows that the test set and training set both decrease steadily, at an almost identical rate. 
+
+## Project Notes and Updates
 
 _**12/2/2017**_
 
