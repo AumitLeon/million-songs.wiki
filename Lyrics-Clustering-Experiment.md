@@ -1,3 +1,12 @@
+In order to cluster songs by their lyrics, we are using the musiXmatch dataset (official lyrics collection of the Million Song Dataset).
+
+Description of MXM Dataset
+* Provides lyrics for many tracks of the Million Songs Dataset
+* The lyrics come in _**bag-of-words format**_
+* Each track is described as the word-counts for a dictionary of the top 5,000 words across the set
+* There are 210,519 training bag-of-words and 27,143 testing ones. However, given that we are not predicting anything for clustering we combined these two sets
+
+
 ## Using scikit-learn KMeans 
 
 ### Experiments and Results
