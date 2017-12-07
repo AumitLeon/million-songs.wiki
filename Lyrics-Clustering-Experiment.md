@@ -101,9 +101,16 @@ By applying the “elbow method” to the above graph for J vs. K=1-30, we can s
 
 Furthermore, the results obtained when clustering with K=10 also suggest that **K=3** would be a reasonable value for the number of clusters.
 
-### Predicting resulted Clusters with other features 
+### Year distribution in each cluster
+
+#### Cluster 0 
 
 ![](https://github.com/AumitLeon/million-songs/blob/master/plots/k_3cluster0.png)
+
+## Cluster 1
+
+
+#### Cluster 2
 
 
 
