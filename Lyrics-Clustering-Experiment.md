@@ -98,6 +98,7 @@ Cluster 8: 1
 
 Cluster 9: 1
 
+As shown above, most of the tracks were assigned to just 3 clusters out of the 10. This would be a interesting fact to investigate for future work.
 
 ### Choosing value of K
 
