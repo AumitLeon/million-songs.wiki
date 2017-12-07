@@ -6,10 +6,9 @@ Description of MXM Dataset
 * Each track is described as the word-counts for a dictionary of the top 5,000 words across the set
 * There are 210,519 training bag-of-words and 27,143 testing ones. However, given that we are not predicting anything for clustering we combined these two sets
 
+## Experiments and Results
+### Using scikit-learn KMeans 
 
-## Using scikit-learn KMeans 
-
-### Experiments and Results
 1. **K = 1 to 30. Using a set of 10,000 songs**
 
 ![](https://github.com/AumitLeon/million-songs/blob/master/plots/KMeansK1_30.png)
@@ -48,7 +47,7 @@ _List of Costs_
 * K = 29. J = 57.7724285232
 * K = 30. J = 57.7025893269
 
-## Using scikit-learn MiniBatchKMeans 
+### Using scikit-learn MiniBatchKMeans 
 
 **1. K = 10**
 
