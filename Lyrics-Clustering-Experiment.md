@@ -109,8 +109,9 @@ Furthermore, the results obtained when clustering with K=10 also suggest that **
 
 ## Cluster 1
 
+![](https://github.com/AumitLeon/million-songs/blob/master/plots/K_3cluster1.png)
 
 #### Cluster 2
 
-
+![](https://github.com/AumitLeon/million-songs/blob/master/plots/K_3cluster2.png)
 
