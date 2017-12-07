@@ -45,12 +45,22 @@ _List of Costs_
 
 _J = 60.4381434773_
 Cluster 0: 1
+
 Cluster 1: 155786
+
 Cluster 2: 36060
+
 Cluster 3: 1
+
 Cluster 4: 1
+
 Cluster 5: 9
+
 Cluster 6: 45801
+
 Cluster 7: 1
+
 Cluster 8: 1
+
 Cluster 9: 1
+
