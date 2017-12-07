@@ -7,8 +7,6 @@ As described by the UCI website: Features extracted from the 'timbre' features f
 ## Experiments and Results
 The following is a discussion and log of the year prediction experiments that we ran. Most of these jobs were either launched on the Condor distributed computing system, or were run directly from our computers. The majority of these experiments utilized the Keras deep learning library. We decided to use Keras primarily because of the flexability provided by the library, as well as the detailed metadata provided for every job-- this data was especially useful in our efforts to tune key hyperparameters. 
 
-_**12/3/2017**_
-
 ### Semi Deep model: 50 Hidden Layers
 * Hidden Layers: 50
 
@@ -37,12 +35,11 @@ _**12/3/2017**_
 * Neterov: True
 
 **Performance:**
-7.8% accuracy on the validation set.
 
 ![](https://github.com/AumitLeon/million-songs/blob/master/plots/deep_tuned_model_acc.png)
 ![](https://github.com/AumitLeon/million-songs/blob/master/plots/deep_tuned_model_loss.png)
 
-From the above plots
+This model achieved 7.8% accuracy on the test set, which is emblamatic of the accuracy levels we had achived up till this point. From the model accuracy plot above, we can see that the accuracy of the test set follows the accuracy of the training set, although there is major oscillation which might be an issue with our learning rate. The model loss shows that the training set loss decreases as we might expect it to in a low bias setting, but the test loss is much lower than the training loss, future work should investigate the cause of this. 
 
 ### extra_deep_net:
 * Hidden Layers: 250
