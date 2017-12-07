@@ -42,7 +42,9 @@ _List of Costs_
 ## Using scikit-learn MiniBatchKMeans 
 
 **1. K = 10**
+
 **Results**
+
 _J = 60.4381434773_
 
 _{0: 1, 1: 155786, 2: 36060, 3: 1, 4: 1, 5: 9, 6: 45801, 7: 1, 8: 1, 9: 1}_
