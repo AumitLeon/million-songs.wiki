@@ -31,7 +31,7 @@ The returned list was later used to compute the clusters.
 ## Experiments and Results
 ### Using scikit-learn KMeans 
 
-1. **K = 1 to 30. Using a set of 10,000 songs**
+1. **K = 1 to 30. Using all 237,662 trackss**
 
 ![](https://github.com/AumitLeon/million-songs/blob/master/plots/KMeansK1_30.png)
 
@@ -71,7 +71,11 @@ _List of Costs_
 
 ### Using scikit-learn MiniBatchKMeans 
 
-**1. K = 10**
+**1. K = 1 to 30. Using all 237,662 trackss**
+
+![](https://github.com/AumitLeon/million-songs/blob/master/plots/minibatchK1_30.png)
+
+**2. K = 10**
 
 _J = 60.4381434773_
 Cluster 0: 1
