@@ -1,10 +1,27 @@
-In order to cluster songs by their lyrics, we are using the musiXmatch dataset (official lyrics collection of the Million Song Dataset).
+In order to cluster songs by their lyrics, we used the musiXmatch dataset —official lyrics collection of the Million Song Dataset (https://labrosa.ee.columbia.edu/millionsong/musixmatch).
 
 Description of MXM Dataset
 * Provides lyrics for many tracks of the Million Songs Dataset
 * The lyrics come in _**bag-of-words format**_
 * Each track is described as the word-counts for a dictionary of the top 5,000 words across the set
 * There are 210,519 training bag-of-words and 27,143 testing ones. However, given that we are not predicting anything for clustering we combined these two sets
+
+## Converting the data to a usable format
+
+They MXM Dataset provides 2 txt files formatted as follow (per line):
+
+# - comment, ignore
+%word1,word2,... - list of top words, in popularity order
+TID,MXMID,idx:cnt,idx:cnt,... - track ID from MSD, track ID from musiXmatch,
+then word index : word count (word index starts at 1!)
+
+To deal with this data, we created a function read_txt (found in lyrics-experiment.py) that takes a filename as parameter and returns a tuple with: 
+1. list of 5,000 words,
+2. list with the word index: count, 
+3. list with track ID from MSD, and 
+4. list with track ID from musiXmatch
+
+Afterwards, the function 
 
 ## Experiments and Results
 ### Using scikit-learn KMeans 
