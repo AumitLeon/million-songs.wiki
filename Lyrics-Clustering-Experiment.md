@@ -10,12 +10,9 @@ Description of MXM Dataset
 
 They MXM Dataset provides 2 txt files formatted as follow (per line):
 
-* # - comment, ignore
-
+* '# - comment, ignore
 * %word1,word2,... - list of top words, in popularity order
-
 * TID,MXMID,idx:cnt,idx:cnt,... - track ID from MSD, track ID from musiXmatch,
-
 * word index : word count (word index starts at 1!)
 
 To deal with this data, we created a function read_txt (found in lyrics-experiment.py) that takes a filename as parameter and returns a tuple with: 
