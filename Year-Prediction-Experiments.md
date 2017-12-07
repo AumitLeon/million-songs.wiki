@@ -1,6 +1,8 @@
 In order to develop a machine learning model that could accurately predict the year a song was released, we focused our efforts on a simplified dataset created from the Million Songs Dataset: http://archive.ics.uci.edu/ml/datasets/YearPredictionMSD#
 
+The dataset comes with 91 features (the year a particular song was released, 12 timbre average, and 78 covariance average). There is no implicit link via track id that signifies what song a particular training example is referring to, but we can deconstruct the timbre and segment attributes provided as features provided in the Million Songs Dataset to match these training examples with those songs-- future work and further analysis can focus on this area. 
 
+As described by the UCI website: Features extracted from the 'timbre' features from The Echo Nest API. We take the average and covariance over all 'segments', each segment being described by a 12-dimensional timbre vector.
 
 ## Experiments and Results
 The following is a discussion and log of the year prediction experiments that we ran. Most of these jobs were either launched on the Condor distributed computing system, or were run directly from our computers. The majority of these experiments utilized the Keras deep learning library. We decided to use Keras primarily because of the flexability provided by the library, as well as the detailed metadata provided for every job-- this data was especially useful in our efforts to tune key hyperparameters. 
