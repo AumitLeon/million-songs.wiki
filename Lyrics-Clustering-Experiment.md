@@ -95,5 +95,9 @@ Cluster 8: 1
 Cluster 9: 1
 
 
-_The above graph for K=1 to K=30, and the results obtained when clustering with K=10 suggest that **K=3** would be a reasonable value for the number of clusters._
+### Choosing value of K
+
+By applying the “elbow method” to the above graph for J vs. K=1-30, we can see how from K=1 the cost J goes down rapidly, and after it reaches K=3, the cost starts going down slowly.
+
+Furthermore, the results obtained when clustering with K=10 suggest that **K=3** would be a reasonable value for the number of clusters.
 
