@@ -237,6 +237,9 @@ This experiment was meant to measure the effect of feature scaling on our models
 
 This model achived a 6.5% accuracy on the test set-- which is on the lower end of our other observations. The model accuracy plot shows the test set oscillating wildly, while the train accuracy remains relatively stagnant. The model loss plot shows that the test set and training set both decrease steadily, at an almost identical rate. 
 
+### Support Vector Machines for Year Prediction
+We implemented a support vector machine using scikit-learn's SVM library in order to produce year predictions. We also applied the GridSearchCV algorithm using 3-fold cross validation in order to run a parameter sweep for C and Gamma. These were part of our initial observations so we did not read to0 deeply into our results here, but we did manage a maximum of 31% accuracy on our test set.
+
 ## Project Notes and Updates
 
 _**12/2/2017**_
