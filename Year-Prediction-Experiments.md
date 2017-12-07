@@ -41,10 +41,10 @@ The following is a discussion and log of the year prediction experiments that we
 
 This model achieved 7.8% accuracy on the test set, which is emblamatic of the accuracy levels we had achived up till this point. From the model accuracy plot above, we can see that the accuracy of the test set follows the accuracy of the training set, although there is major oscillation which might be an issue with our learning rate. The model loss shows that the training set loss decreases as we might expect it to in a low bias setting, but the test loss is much lower than the training loss, future work should investigate the cause of this. 
 
-### extra_deep_net:
+### Extra deep net: 250 Hidden Layers
 * Hidden Layers: 250
 
-* Hidden units: 100 for each of the 5 hidden units
+* Hidden units: 100 for each of the 250 hidden units
 
 * Activation Function = Relu For hidden layers, softmax for output layer 
 
@@ -69,12 +69,13 @@ This model achieved 7.8% accuracy on the test set, which is emblamatic of the ac
 * Neterov: True
 
 **Performance:**
-6.5% performance on test set.
 
 ![](https://github.com/AumitLeon/million-songs/blob/master/plots/extra_deep_net_model_acc.png)
 ![](https://github.com/AumitLeon/million-songs/blob/master/plots/extra_deep_net_model_loss.png)
 
-### deep_net second interation:
+This model achieved 6.5% performance on test set, which is bit of a decrease in the accuracies we had been getting to this point. The accuracy plot for this experiment is rather odd, indicating major oscillations between the 1st and 5th epoch, as ell as between the 100th and 150th epoch. The model loss plot shows that the loss of the training and test set follows an almost identical trend, which tells us that we are moving in the right direction in using a deeper neural net architecture. 
+
+### Semi-Deep Net: 25 Hidden Layers 
 
 * Hidden Layers: 25
 
@@ -103,14 +104,13 @@ This model achieved 7.8% accuracy on the test set, which is emblamatic of the ac
 * Neterov: True
 
 **Performance:**
-8.1% on the test set. 
 
 ![](https://github.com/AumitLeon/million-songs/blob/master/plots/deep_net_model_acc.png)
 ![](https://github.com/AumitLeon/million-songs/blob/master/plots/deep_net_model_loss.png)
 
-Running multiple experiments on condor: 
+This model achieved 8.1% on the test set, which is a bit higher than the accuracies we have been observing up to this point. The model accuracy shows that the training and test set are again matching each other in terms of the trend of the function. The test accuracy oscillates wildly between epochs, which may be a function of our learning rate being to large and causing the model to jump around local minima. The model loss plot is emblematic of the performance of the deep net models we have been observing up to this point-- the training and test loss mirror each other. 
 
-### simple_model:
+### Simple Model: 5 Hidden Layers
 
 * Hidden Layers: 5
 
