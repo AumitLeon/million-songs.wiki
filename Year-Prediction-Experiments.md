@@ -1,6 +1,7 @@
-This serves as a log for our experiments-- we can easily keep track of the what we're working on to easily track what methods are worth pursuing further. 
+In order to develop a machine learning model that could accurately predict the year a song was released, we focused our efforts on a simplified dataset created from the Million Songs Dataset: http://archive.ics.uci.edu/ml/datasets/YearPredictionMSD#
 
-***
+
+
 ## Experiments and Results
 The following is a discussion and log of the year prediction experiments that we ran. Most of these jobs were either launched on the Condor distributed computing system, or were run directly from our computers. The majority of these experiments utilized the Keras deep learning library. We decided to use Keras primarily because of the flexability provided by the library, as well as the detailed metadata provided for every job-- this data was especially useful in our efforts to tune key hyperparameters. 
 
