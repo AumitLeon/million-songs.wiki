@@ -44,4 +44,13 @@ _List of Costs_
 **1. K = 10**
 
 _J = 60.4381434773_
-_{0: 1, 1: 155786, 2: 36060, 3: 1, 4: 1, 5: 9, 6: 45801, 7: 1, 8: 1, 9: 1}_
+Cluster 0: 1
+Cluster 1: 155786
+Cluster 2: 36060
+Cluster 3: 1
+Cluster 4: 1
+Cluster 5: 9
+Cluster 6: 45801
+Cluster 7: 1
+Cluster 8: 1
+Cluster 9: 1
