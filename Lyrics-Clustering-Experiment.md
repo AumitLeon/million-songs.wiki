@@ -21,9 +21,11 @@ To deal with this data, we created a function read_txt (found in lyrics-experime
 3. list with track ID from MSD, and 
 4. list with track ID from musiXmatch
 
-Afterwards, the function create_vectors takes as parameters list with the word index: count and the number of words (in this case, 5,000). It returns a list of numpy arrays where:
+Afterwards, the function create_vectors takes two parameters -- a list with the 'word index: count' and the number of words (in this case, 5,000). It returns a list of numpy arrays where:
 * each numpy array contains 5,000 entries (every index represents index of a word)
 * the entries were: 0 if the word did not appear in the track, and its frequency otherwise. However, this resulted in a bigger cost J. Therefore, we used 1 for present words and 0 for absent words.
+
+The returned list was later used to compute the clusters. 
 
 
 ## Experiments and Results
@@ -91,4 +93,7 @@ Cluster 7: 1
 Cluster 8: 1
 
 Cluster 9: 1
+
+
+--> The above graph for K=1 to K=30, and the results obtained when clustering with K=10 suggest that ### K=3 would be a reasonable value for the number of clusters.
 
