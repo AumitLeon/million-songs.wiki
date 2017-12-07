@@ -39,8 +39,10 @@ _List of Costs_
 * K = 29. J = 57.7724285232
 * K = 30. J = 57.7025893269
 
-# Clustering MiniBatchKMeans with K = 10
+## Using scikit-learn MiniBatchKMeans 
 
+**1. K = 10**
 **Results**
 _J = 60.4381434773_
+
 _{0: 1, 1: 155786, 2: 36060, 3: 1, 4: 1, 5: 9, 6: 45801, 7: 1, 8: 1, 9: 1}_
