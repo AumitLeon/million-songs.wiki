@@ -7,6 +7,13 @@ As described by the UCI website: Features extracted from the 'timbre' features f
 ## Experiments and Results
 The following is a discussion and log of the year prediction experiments that we ran. Most of these jobs were either launched on the Condor distributed computing system, or were run directly from our computers. The majority of these experiments utilized the Keras deep learning library. We decided to use Keras primarily because of the flexability provided by the library, as well as the detailed metadata provided for every job-- this data was especially useful in our efforts to tune key hyperparameters. 
 
+### K-Nearest-Nieghbors Clustering: 100 Neighbors
+The neural network models were not giving us great results, so we decided to look at the specific experiments run by researchers in the field. K-NN seemed to be a common approach, so we implemented a K-NN with k = 100, as a means of observing the manner in which decision boundaries might be drawn. 
+
+Orignally, we noticed only a 5.7% accuracy on our test set, which is lower than the performance of our neural network models. This opened a new line of inquiry: **_just how off are our predictions?_**
+
+For every prediction and corresponding label, we calculated the absolute value of the difference of these values (i.e, if the test label is 1988, and the prediction was 1995, the absolute value of the difference is |1988 - 1995| = 7 years). This calculation gave us a measure of how far off a given prediction was. Doing this for every prediction and taking the average across that resulting vector showed that the average prediction **_was only off by about 8 years_**. This was tremendous news, because it meant that our data was perhaps not good enough to be able to fuel a model to predict the exact year. If we redefined our measure of success to determine a given generation a song was released (determining whether a prediction is within 10 years of it's actual date), our model has an _**accuracy of 76.42%**_. Future work can focus on parameter tuning and feature scaling. 
+
 ### Semi Deep model: 50 Hidden Layers
 * Hidden Layers: 50
 
