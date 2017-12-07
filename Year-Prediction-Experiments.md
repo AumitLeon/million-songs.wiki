@@ -9,10 +9,10 @@ The following is a discussion and log of the year prediction experiments that we
 
 _**12/3/2017**_
 
-### 50 hidden layers 
+### Semi Deep model: 50 Hidden Layers
 * Hidden Layers: 50
 
-* Hidden units: 100 for each of the 5 hidden units
+* Hidden units: 100 for each of the 50 hidden units
 
 * Activation Function = Relu For hidden layers, softmax for output layer 
 
@@ -41,6 +41,8 @@ _**12/3/2017**_
 
 ![](https://github.com/AumitLeon/million-songs/blob/master/plots/deep_tuned_model_acc.png)
 ![](https://github.com/AumitLeon/million-songs/blob/master/plots/deep_tuned_model_loss.png)
+
+From the above plots
 
 ### extra_deep_net:
 * Hidden Layers: 250
