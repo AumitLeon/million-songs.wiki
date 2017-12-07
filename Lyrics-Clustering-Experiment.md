@@ -95,5 +95,5 @@ Cluster 8: 1
 Cluster 9: 1
 
 
---> The above graph for K=1 to K=30, and the results obtained when clustering with K=10 suggest that ### K=3 would be a reasonable value for the number of clusters.
+_The above graph for K=1 to K=30, and the results obtained when clustering with K=10 suggest that **K=3** would be a reasonable value for the number of clusters._
 
