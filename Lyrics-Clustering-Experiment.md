@@ -11,9 +11,12 @@ Description of MXM Dataset
 They MXM Dataset provides 2 txt files formatted as follow (per line):
 
 '# - comment, ignore
+
 %word1,word2,... - list of top words, in popularity order
+
 TID,MXMID,idx:cnt,idx:cnt,... - track ID from MSD, track ID from musiXmatch,
-then word index : word count (word index starts at 1!)
+
+word index : word count (word index starts at 1!)
 
 To deal with this data, we created a function read_txt (found in lyrics-experiment.py) that takes a filename as parameter and returns a tuple with: 
 1. list of 5,000 words,
@@ -21,7 +24,10 @@ To deal with this data, we created a function read_txt (found in lyrics-experime
 3. list with track ID from MSD, and 
 4. list with track ID from musiXmatch
 
-Afterwards, the function 
+Afterwards, the function create_vectors takes as parameters list with the word index: count and the number of words (in this case, 5,000). It returns a list of numpy arrays where:
+* each numpy array contains 5,000 entries (every index represents index of a word)
+* the entries were: 0 if the word did not appear in the track, and its frequency otherwise. However, this resulted in a bigger cost J. Therefore, we used 1 for present words and 0 for absent words.
+
 
 ## Experiments and Results
 ### Using scikit-learn KMeans 
