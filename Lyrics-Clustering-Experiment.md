@@ -29,6 +29,13 @@ The returned list was later used to compute the clusters.
 
 
 ## Experiments and Results
+
+### Using HW5 KMeans program
+
+**1. K = 1 to 30. Using 1,000 trackss**
+
+![](https://github.com/AumitLeon/million-songs/blob/master/plots/1000ex.png)
+
 ### Using scikit-learn KMeans 
 
 1. **K = 1 to 30. Using all 237,662 trackss**
@@ -100,12 +107,6 @@ Cluster 8: 1
 Cluster 9: 1
 
 As shown above, most of the tracks were assigned to just 3 clusters out of the 10. This would be a interesting fact to investigate for future work.
-
-### Using HW5 KMeans program
-
-**1. K = 1 to 30. Using 1,000 trackss**
-
-![](https://github.com/AumitLeon/million-songs/blob/master/plots/1000ex.png)
 
 ### Choosing value of K
 
